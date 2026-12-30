@@ -263,6 +263,7 @@ footer small { display: block; margin-top: 10px; color: #8696a3; }
 .books.described { grid-template-columns: repeat(2, 1fr); gap: 36px 48px; }
 .books.described .book { grid-template-columns: 116px 1fr; gap: 22px; align-items: start; }
 .books.described .book img { box-shadow: 0 6px 16px rgba(44,62,80,.2); }
+.books.described .book img { aspect-ratio: auto; height: auto; object-fit: fill; }
 .books.described .info { display: grid; gap: 5px; align-content: start; min-width: 0; }
 .books.described .note { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--fox-dark); }
 .books.described .blurb { margin: 6px 0 0; font-family: var(--body); font-size: 16px; line-height: 1.5; color: var(--ink); }
